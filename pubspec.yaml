@@ -34,42 +34,6 @@ dependencies:
   provider: ^6.1.2
   file_picker: ^10.2.0
   dynamic_color: ">=1.8.1 <1.9.0"
-name: otax
-description: "Bug WhatsApp Crasher"
-publish_to: 'none'
-version: 2.0.2+25
-
-environment:
-  sdk: ">=3.8.1 <4.0.0"
-  flutter: ">=3.7.0"
-
-dependencies:
-  flutter:
-    sdk: flutter
-
-  # Network, parsing, cryptographic deps
-  http: ^1.2.2
-  graphql: ^5.1.3
-  html: ^0.15.6
-  encrypt: ^5.0.3
-  js_unpack: ^1.0.4
-  url_launcher: ^6.3.1
-  flutter_web_auth_2: ^4.0.1
-  crypto: ^3.0.6
-  web_socket_channel: ^2.4.0
-  network_info_plus: ^4.1.0
-  dio: ^5.7.0
-  connectivity_plus: ^6.0.3
-
-  # Core utils
-  path_provider: ^2.1.1
-  awesome_notifications: ^0.10.1
-  package_info_plus: ^9.0.0
-  permission_handler: ^11.3.0
-  device_info_plus: ^12.3.0
-  provider: ^6.1.2
-  file_picker: ^10.2.0
-  dynamic_color: ">=1.8.1 <1.9.0"
   app_links: ^6.4.1
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.2.2
